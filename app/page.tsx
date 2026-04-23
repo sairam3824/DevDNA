@@ -95,9 +95,17 @@ export default function Home() {
           </Link>
         </div>
 
-        <div className="mt-20 text-center text-gray-500 text-sm">
-          <p>Built by <Link href="/sairam3824" className="text-purple-400 hover:text-purple-300">sairam3824</Link></p>
-          <p className="mt-2">Open source on <a href="https://github.com/sairam3824/devdna" className="text-purple-400 hover:text-purple-300" target="_blank" rel="noopener noreferrer">GitHub</a></p>
+        <div className="mt-20 text-center text-gray-500 text-sm space-y-4">
+          <p>Built with ❤️ by <Link href="/sairam3824" className="text-purple-400 hover:text-purple-300 font-medium">sairam3824</Link></p>
+          <div className="flex justify-center gap-6">
+            <a href="https://github.com/sairam3824/devdna" className="text-purple-400 hover:text-purple-300 transition-colors flex items-center gap-1" target="_blank" rel="noopener noreferrer">
+              <span>View Source</span>
+            </a>
+            <span className="text-gray-700">•</span>
+            <a href="https://github.com/sairam3824/devdna" className="text-purple-400 hover:text-purple-300 transition-colors flex items-center gap-1" target="_blank" rel="noopener noreferrer">
+              <span>Star on GitHub</span>
+            </a>
+          </div>
         </div>
       </div>
     </main>
