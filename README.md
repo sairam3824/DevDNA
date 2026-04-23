@@ -1,52 +1,51 @@
-# DevDNA
+# DevDNA 🧬
 
-Analyze your GitHub profile and discover your Developer DNA.
+**Analyze your GitHub profile and discover your Developer DNA.**
+
+AI-powered analysis of your GitHub identity. Visualize your skills as an interactive 3D DNA helix.
 
 Done with Google Antigravity.
 
-## Features
+## ✨ Features
 
-- Interactive 3D DNA helix visualization of developer skills
-- AI Readiness Score (0-100)
-- Developer archetype identification
-- Skill proficiency analysis
-- Career trajectory predictions
+- **Interactive 3D DNA Helix**: Your skills visualized as a rotating double helix using Three.js.
+- **AI Readiness Score**: How ready are you for the GenAI era? (0-100).
+- **Developer Archetype**: Discover which of 12 developer types you are based on code analysis.
+- **Skill Breakdown**: Deep dive into languages, frameworks, and technologies you master.
+- **Career Trajectory**: AI predicts your ideal role and next skills to acquire.
+- **Shareable Profile**: Beautiful profile page optimized for sharing with your network.
 
-## Tech Stack
+## 🚀 Getting Started
 
-- Next.js 14
-- TypeScript
-- Three.js
-- Tailwind CSS
-- GitHub API
+### Prerequisites
 
-## Setup
+- Node.js 18+ 
+- GitHub Personal Access Token (for higher rate limits)
 
-```bash
-npm install
-npm run dev
-```
+### Installation
 
-Open http://localhost:3000
+1. Clone the repository:
+   ```bash
+   git clone https://github.com/sairam3824/DevDNA.git
+   ```
+2. Install dependencies:
+   ```bash
+   npm install
+   ```
+3. Set up environment variables:
+   Create a `.env.local` file with your `GITHUB_TOKEN`.
+4. Run the development server:
+   ```bash
+   npm run dev
+   ```
 
-## Environment Variables
+## 🛠️ Tech Stack
 
-Optional: Add `GITHUB_TOKEN` to `.env.local` for higher API rate limits.
+- **Framework**: Next.js 15 (App Router)
+- **Styling**: Tailwind CSS
+- **Visualization**: Three.js / React Three Fiber
+- **AI**: Google Gemini API
+- **Deployment**: Vercel
 
-```
-GITHUB_TOKEN=your_token_here
-NEXT_PUBLIC_BASE_URL=http://localhost:3000
-```
-
-## Deploy
-
-Deploy to Vercel with one click or use:
-
-```bash
-npm run build
-npm start
-```
-
-## License
-
-MIT
+---
+Built with ❤️ by [sairam3824](https://github.com/sairam3824)
